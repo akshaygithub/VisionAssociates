@@ -2,6 +2,7 @@
 
 React + Vite + Tailwind CSS. Responsive for phone, tablet and desktop.
 
+
 ## Run it
 ```bash
 npm install
