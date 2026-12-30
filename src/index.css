@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px; /* keeps section titles clear of the sticky header */
+  }
+  body {
+    @apply bg-surface text-on-surface font-body antialiased;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-gutter-sm rounded font-body text-label-lg min-h-[44px]
+      transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2
+      focus-visible:outline-primary;
+  }
+  .btn-primary {
+    @apply btn bg-primary px-gutter-lg py-2.5 text-on-primary hover:bg-secondary;
+  }
+  .btn-secondary {
+    @apply btn border border-outline-variant bg-surface-lowest px-gutter-lg py-2.5 text-on-surface hover:bg-surface-low;
+  }
+  .btn-whatsapp {
+    @apply btn bg-whatsapp px-gutter-xl py-3 text-white hover:opacity-90 focus-visible:outline-whatsapp;
+  }
+  .field {
+    @apply w-full rounded border border-outline-variant bg-surface px-gutter-md py-3 font-body text-body-md text-on-surface
+      placeholder:text-on-surface-variant/70 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary;
+  }
+}
