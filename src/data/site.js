@@ -1,6 +1,8 @@
 // ─────────────────────────────────────────────────────────────
 //  Edit this file to update the website. No other code changes needed.
 // ─────────────────────────────────────────────────────────────
+// Builds a correct image URL whether the site is hosted at the root or in a subfolder.
+const img = (file) => `${import.meta.env.BASE_URL}images/${file}`;
 
 export const CONTACT = {
   owner: 'Ranjith Acharya',
