@@ -3,6 +3,7 @@ import Header from './components/Header.jsx';
 import Hero from './components/Hero.jsx';
 import Services from './components/Services.jsx';
 import Projects from './components/Projects.jsx';
+import InteriorShowcase from './components/InteriorShowcase.jsx';
 import Enquiry from './components/Enquiry.jsx';
 import Footer from './components/Footer.jsx';
 import StickyEnquire from './components/StickyEnquire.jsx';
@@ -39,6 +40,7 @@ export default function App() {
         <Hero />
         <Services onEnquire={enquireService} />
         <Projects onEnquireSimilar={enquireSimilar} />
+        <InteriorShowcase onEnquire={enquireService} />
         <Enquiry form={form} setForm={setForm} />
       </main>
       <Footer />

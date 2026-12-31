@@ -4,6 +4,7 @@ import { Icons } from './icons.js';
 const LINKS = [
   { href: '#services', label: 'Services' },
   { href: '#completed', label: 'Completed Homes' },
+  { href: '#interiors', label: 'Interiors' },
   { href: '#enquiry', label: 'Enquiry' },
 ];
 
