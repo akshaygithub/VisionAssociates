@@ -1,6 +1,7 @@
 // ─────────────────────────────────────────────────────────────
 //  Edit this file to update the website. No other code changes needed.
 // ─────────────────────────────────────────────────────────────
+
 // Builds a correct image URL whether the site is hosted at the root or in a subfolder.
 const img = (file) => `${import.meta.env.BASE_URL}images/${file}`;
 
@@ -12,7 +13,7 @@ export const CONTACT = {
 };
 
 export const HERO = {
-  image: '/images/hero.jpg',
+  image: img('hero.jpg'),
   alt: 'Futuristic cantilevered travertine and louvre residence engineered by Vision Associates',
   captionLeft: 'VISION ASSOCIATES // CANTILEVERED TRAVERTINE & SOLAR LOUVRE RESIDENCE',
   captionRight: '4,120 SQ.FT • NET-ZERO READY',
@@ -85,7 +86,7 @@ export const PROJECTS = [
     title: 'Koteshwara Curved-Portico Villa',
     shortTitle: 'Curved-Portico Villa',
     listMeta: 'Koteshwara • Turnkey Build',
-    image: '/images/project-1.jpg',
+    image: img('project-1.jpg'),
     summary: 'Two-story contemporary residence featuring a vaulted cantilevered portico, slate-grey stone cladding, toughened glass balcony railing, and interlocked courtyard paving.',
     plot: '40 × 60 ft',
     area: '3,420 sq.ft',
@@ -98,7 +99,7 @@ export const PROJECTS = [
     title: 'Jali-Screen Modern Residence',
     shortTitle: 'Jali-Screen Residence',
     listMeta: 'Kundapura • Construction + Interiors',
-    image: '/images/project-2.jpg',
+    image: img('project-2.jpg'),
     summary: 'Flat-roof minimalist home with a full-height geometric laser-cut jali screen, recessed stone-clad sit-out, and cantilevered flat carport.',
     plot: '35 × 55 ft',
     area: '2,980 sq.ft',
@@ -111,7 +112,7 @@ export const PROJECTS = [
     title: 'Vaulted Portico Wing',
     shortTitle: 'Vaulted Portico Wing',
     listMeta: 'Koteshwara • Side Elevation',
-    image: '/images/project-3.jpg',
+    image: img('project-3.jpg'),
     summary: 'Side-perspective view showcasing the pitched shingle-accented portico roof, split-level terrace slabs, and landscaped perimeter lawn.',
     plot: '40 × 60 ft',
     area: '3,420 sq.ft',
@@ -124,7 +125,7 @@ export const PROJECTS = [
     title: 'Glass-Balcony Courtyard Villa',
     shortTitle: 'Glass-Balcony Villa',
     listMeta: 'Kundapura • Corner Elevation',
-    image: '/images/project-4.jpg',
+    image: img('project-4.jpg'),
     summary: 'Corner-elevation residence highlighting the cantilevered upper glass balcony, ochre-framed double-height window bay, and vertical stone cladding.',
     plot: '38 × 55 ft',
     area: '3,150 sq.ft',
